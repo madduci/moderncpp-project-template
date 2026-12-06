@@ -1,5 +1,5 @@
 [requires]
-openssl/4.0.3
+openssl/4.1.1
 doctest/2.5.3
 
 [generators]
